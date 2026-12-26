@@ -1,0 +1,39 @@
+body.kyoto-album{background:#101413;color:#eeeae3}
+.kyoto-album .top-shell{background:transparent}
+.kyoto-shell,.kyoto-footer{max-width:1240px;margin:0 auto;padding:0 28px}
+.kyoto-shell .back{display:inline-block;margin-top:18px;color:#c7aa8d;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.kyoto-shell .back:hover,.kyoto-footer a:hover{text-decoration:underline}
+.kyoto-shell .h2-intro{max-width:970px;margin:65px auto 48px}
+.kyoto-shell .h2-intro h1{font-size:clamp(65px,8vw,116px);line-height:1.04}
+.kyoto-meta{display:flex;justify-content:center;flex-wrap:wrap;column-gap:36px;row-gap:10px;color:#d0c0ae;font-size:14px}
+.kyoto-meta strong{color:#f8e4cf}
+.kyoto-parts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 26px;margin-top:26px;font-size:14px}
+.kyoto-parts a{color:#ecd3ba;border-bottom:1px solid #7a6758;padding-bottom:3px}
+.kyoto-parts a:hover{color:#fff}
+.kyoto-part{padding:48px 0 58px;scroll-margin-top:20px;border-top:1px solid rgba(236,219,202,.22)}
+.kyoto-part-head{text-align:center;margin:0 auto 38px}
+.kyoto-part-head h2{font:400 clamp(38px,6.2vw,78px)/1.05 Georgia,serif;letter-spacing:-.045em;margin:17px 0 12px}
+.kyoto-part-head p{font:italic 19px/1.6 Georgia,serif;color:#c4b6a6;margin:0}
+.kyoto-frame{display:block;width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;cursor:zoom-in;line-height:0}
+.kyoto-frame img{display:block;width:100%;height:auto;object-fit:contain;margin:0;transform:none}
+.kyoto-frame:focus-visible{outline:2px solid #ddb790;outline-offset:3px}
+.kyoto-feature{width:min(100%,1100px);margin:0 auto 20px}
+.kyoto-row{display:grid;gap:14px;align-items:start;margin:20px 0}
+.kyoto-ruri-windows{grid-template-columns:minmax(0,1.77778fr) minmax(0,1.77531fr)}
+.kyoto-panorama{margin:20px 0}
+.kyoto-ruri-details{grid-template-columns:minmax(0,1.77778fr) minmax(0,.6675fr);max-width:1000px;margin-inline:auto}
+.kyoto-night-landscapes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kyoto-night-portraits{grid-template-columns:minmax(0,.6086fr) minmax(0,.6726fr);max-width:900px;margin-inline:auto}
+.kyoto-night-details{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1000px;margin:28px auto 0}
+.kyoto-footer{display:flex;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:48px;color:#a89f93;font-size:13px}
+.kyoto-footer a{color:#c7aa8d}
+@media(max-width:600px){
+.kyoto-shell,.kyoto-footer{padding-inline:18px}
+.kyoto-shell .h2-intro{margin:38px auto 32px}
+.kyoto-part{padding:35px 0 36px}
+.kyoto-part-head{margin-bottom:24px}
+.kyoto-part-head p{font-size:17px}
+.kyoto-row{grid-template-columns:1fr;gap:10px;margin:10px 0}
+.kyoto-feature,.kyoto-panorama{margin:10px 0}
+.kyoto-footer{flex-direction:column}
+}

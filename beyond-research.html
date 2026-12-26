@@ -25,6 +25,20 @@ body{background:#101413;color:#eeeae3} .top-shell{background:transparent} .beyon
 :is(.xpan-cover,.wide-cover) h2{font-size:clamp(40px,6.2vw,88px);line-height:1;overflow-wrap:anywhere;margin:15px 0 18px}
 :is(.xpan-cover,.wide-cover) .h2-cover-text p{max-width:680px;margin:16px 0}
 :is(.xpan-cover,.wide-cover) .album-cta{margin-top:12px}
+
+/* Four collections fit into a responsive two-column index. The native
+   cover compositions are displayed within equal-sized image areas. */
+.album-collection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.album-collection .album-cover-link{margin:0;padding:24px;min-width:0;border:1px solid rgba(236,219,202,.17);border-radius:2px;display:flex}
+.album-collection .h2-cover{max-width:none;width:100%;margin:0;display:flex;flex-direction:column;gap:18px;align-items:stretch}
+.album-collection .h2-cover-photo{width:100%;aspect-ratio:16/10;min-height:0;min-width:0;background:#0d1110;overflow:hidden}
+.album-collection .h2-cover-photo img{width:100%;height:100%;max-width:100%;max-height:none;object-fit:contain;box-shadow:none;border-radius:0}
+.album-collection .h2-cover-text{padding:0;align-self:stretch;display:flex;flex:1 1 auto;flex-direction:column;align-items:flex-start}
+.album-collection .h2-cover-text h2{font:400 clamp(33px,3.9vw,56px)/1.03 Georgia,serif;letter-spacing:-.045em;overflow-wrap:anywhere;margin:14px 0}
+.album-collection .h2-cover-text p{font:italic 18px/1.5 Georgia,serif;margin:0 0 10px;max-width:none}
+.album-collection .meta-line{gap:6px 18px;margin:8px 0 17px;font-size:13px}
+.album-collection .album-cta{margin-top:auto;padding:9px 14px;letter-spacing:.12em}
+@media(max-width:760px){.album-collection{grid-template-columns:1fr;gap:16px}.album-collection .album-cover-link{padding:16px}.album-collection .h2-cover-text h2{font-size:40px}.album-collection .h2-cover-text p{font-size:17px}}
 </style></head><body class="hybrid-two">
 <div class="top-shell"><header class="wrap site-nav"><a class="logo" href="index.html"><span class="logo-symbol">✳</span><span class="logo-words">KUNYANG WANG<small>HYDROLOGY &amp; ENVIRONMENTAL SCIENCE</small></span></a><nav aria-label="Main navigation" class="navlinks"><a class="" href="index.html">Home</a><a class="" href="index.html#research">Research</a><a class="" href="publications.html">Publications</a><a class="" href="projects.html">Projects</a><a class="" href="resources.html">Resources</a><a class="active" href="beyond-research.html">Beyond Research</a><a class="" href="cv.html">CV</a><a class="" href="contact.html">Contact</a></nav></header></div>
 <main class="beyond-wrap">
@@ -33,6 +47,7 @@ body{background:#101413;color:#eeeae3} .top-shell{background:transparent} .beyon
 <h1>Beyond Research.</h1>
 <p class="intro">Collections of photographs arranged as small visual journals — more like albums than galleries.</p>
 </section>
+<div class="album-collection">
 <a class="h2-cover-shell album-cover-link" href="album.html?album=kumano-kodo" aria-label="Open Kumano Kodo photographic album, 14 photographs">
   <div class="h2-cover">
     <div class="h2-cover-photo"><img src="photos/albums/kumano-kodo/01-mg-9178-1.webp" alt="Stone stairway disappearing into misty forest on Kumano Kodo"/></div>
@@ -69,6 +84,19 @@ body{background:#101413;color:#eeeae3} .top-shell{background:transparent} .beyon
     </div>
   </div>
 </a>
+<a class="h2-cover-shell album-cover-link wide-cover" href="album-kyoto.html" aria-label="Open Kyoto photographic album, 12 photographs">
+  <div class="h2-cover">
+    <div class="h2-cover-photo"><img src="photos/albums/kyoto/b0001041-thumb.webp" alt="Brilliant autumn foliage reflected in the polished table at Rurikoin" loading="lazy" width="1920" height="1279"/></div>
+    <div class="h2-cover-text">
+      <div class="section-label">Photographic Journal</div>
+      <h2>Kyoto.</h2>
+      <p>Rurikoin in autumn daylight and Tōfuku-ji after dark.</p>
+      <div class="meta-line"><span>📍 Kyoto, Japan</span><span>📷 <strong>Hasselblad</strong> X2D II 100C</span></div>
+      <span class="album-cta" aria-hidden="true">Open album <span aria-hidden="true">↗</span></span>
+    </div>
+  </div>
+</a>
+</div>
 <div class="album-grid-note"><span>All photographs © Kunyang Wang. All rights reserved.</span></div>
 </main>
 <footer id="contact"><div class="wrap"><span>KUNYANG WANG · HIROSHIMA UNIVERSITY</span><span><a href="mailto:kywang@hiroshima-u.ac.jp" rel="noopener noreferrer" target="_blank">EMAIL <span aria-hidden="true">↗</span></a> · <a href="https://orcid.org/0000-0001-8528-1574" rel="noopener noreferrer" target="_blank">ORCID <span aria-hidden="true">↗</span></a> · <a href="https://github.com/kywang32" rel="noopener noreferrer" target="_blank">GITHUB <span aria-hidden="true">↗</span></a></span></div></footer>
