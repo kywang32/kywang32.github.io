@@ -1,0 +1,96 @@
+/* Seasonal treatment is opt-in, so the other academic pages retain the turquoise theme. */
+body.autumn-home {
+  --turquoise:#D0AA79; --turquoise-bright:#ECCB9D;
+  --deep-ocean:#211E1A; --text:#383127;
+  background:#F5F1EA; color:#383127;
+}
+.autumn-home .top-shell,.autumn-home footer{background:#211E1A;color:#F3EDE3}
+.autumn-home .site-nav{border-bottom-color:#C9B59A36}
+.autumn-home .logo-symbol{color:#D4AE7E}
+.autumn-home .logo-words small{color:#C6BBAA}
+.autumn-home .navlinks a:hover,.autumn-home .navlinks a:focus-visible{color:#ECCB9D}
+.autumn-home .hero-left{background:#332D27;border-top-color:#C6A16D70}
+.autumn-home .hero .eyebrow,.autumn-home .hero .left-bottom{color:#C4B6A3}
+.autumn-home .left-bottom{border-top-color:#C4B6A344}
+.autumn-home .left-inner .tiny-caps{color:#E0BD8E}
+.autumn-home .left-inner h1>span:first-child{color:#E0BD8E}
+.autumn-home .left-inner h1 .stop{color:#D5A374}
+.autumn-home .left-inner p{color:#DED4C6}
+.autumn-home .actions .primary{background:#D7B17E;color:#272119;box-shadow:0 8px 28px #140D0838}
+.autumn-home .actions .primary:hover{background:#EAC99E}
+.autumn-home .actions .secondary{border-bottom-color:#C5B49E}
+.autumn-home .hero-board .photo-tile{background:#261C19}
+.autumn-home .hero-board .photo-tile>img{filter:none}
+.autumn-home .hero-board .photo-tile .image-top{text-shadow:0 1px 9px #170E09C9}
+.autumn-home .hero-board .photo-tile:hover .image-top{color:#F1CE9F}
+.autumn-home .hero-board .photo-tile:focus-visible,
+.autumn-home .model-guide-link:focus-visible,.autumn-home .model-guide-zoom:focus-visible,
+.autumn-home .hero-board .portrait-tile:focus-visible{outline-color:#DBB886}
+.autumn-home .model-guide-tile{background:#EFE6D7}
+.autumn-home .model-guide-caption{background:#E8D9C3;color:#44372B}
+.autumn-home .model-guide-caption small{color:#6E5946}
+.autumn-home .model-guide-zoom{background:#30261FBD}
+.autumn-home .model-guide-zoom:hover{background:#85613E}
+.autumn-home .hero-board .portrait-tile{background:linear-gradient(145deg,#47443A 0%,#37382E 55%,#282C25 100%);color:#F3EDE3}
+.autumn-home .hero-board .portrait-tile::after{border-color:#D8C59B28}
+.autumn-home .hero-board .portrait-kicker{color:#D5C7AC}
+.autumn-home .hero-board .portrait-avatar{box-shadow:0 0 0 2px #D4B486,0 0 0 7px #D4B48628,0 10px 22px #140E095B}
+.autumn-home .hero-board .portrait-tile:hover .portrait-avatar{box-shadow:0 0 0 2px #EDD0A4,0 0 0 7px #EDD0A442,0 10px 22px #140E095B}
+.autumn-home .hero-board .portrait-label strong{color:#F3EDE3}
+.autumn-home .hero-board .portrait-label small{color:#CEBFA4}
+.autumn-home .hero-board .portrait-footer b{color:#E2C294}
+.autumn-home .hero-board .portrait-tile:hover .portrait-footer b{color:#F2DAB7}
+/* Warm ivory reading surfaces and restrained copper links, for the home page only. */
+.autumn-home .focus,.autumn-home #projects.interlude{background:#F5F1EA}
+.autumn-home .selected-publications-band,.autumn-home .resource-band{background:#EBE4D9}
+.autumn-home .focus-intro .tiny-caps,.autumn-home .work .tiny-caps,
+.autumn-home .interlude .tiny-caps,.autumn-home .resource-band .tiny-caps{color:#79502F}
+.autumn-home .focus-intro h2 span,.autumn-home .resource-band h2 span{color:#93623B}
+.autumn-home .focus-intro p,.autumn-home .work p,.autumn-home .interlude p,
+.autumn-home .resource-band>div>p,.autumn-home .focus-card p,.autumn-home .resource-card p{color:#62574A}
+.autumn-home .focus-card,.autumn-home .resource-card{background:#FFFDF8;border-top-color:#BA8F63}
+.autumn-home .focus-card:nth-child(2){border-top-color:#97775A}
+.autumn-home .focus-card:nth-child(3){border-top-color:#AAA697}
+.autumn-home .focus-card h3,.autumn-home .resource-card h3{color:#40362B}
+.autumn-home .focus-card .tag,.autumn-home .resource-card .tag{color:#79502F}
+.autumn-home .resource-card a,.autumn-home .doi-link,.autumn-home .pub-year,
+.autumn-home .inline-cta a,.autumn-home #projects p a{color:#794B28}
+.autumn-home .publication-card .pub-journal{color:#62574A}
+.autumn-home .selected-publications-band .publication-card{border-bottom-color:#CFC3B4}
+.autumn-home .first-author-badge{background:#EADCC7;color:#684826;border-color:#D5C0A1}
+.autumn-home .pills span{border-color:#C0AA8E}
+.autumn-home .pills span:hover{background:#EADCC7}
+.autumn-home footer{color:#D5CBBB}
+.autumn-home footer>.figure-credit{color:#C0B19D;border-top-color:#C0B19D38}
+.autumn-home footer>.figure-credit a{color:#E2C294}
+.autumn-home :focus-visible{outline-color:#BA8F63}
+.autumn-home ::selection{background:#DBB785;color:#211E1A}
+
+/* Each photo journal gets a distinct, near-black background.
+   All photograph files, aspect ratios, galleries and viewer styles stay intact. */
+body.hybrid-two.kumano-tone{--album-bg:#121D17;--album-accent:#B4C6A2;--album-muted:#AEBBAA}
+body.hybrid-two.hiroshima-tone{--album-bg:#211E19;--album-accent:#D6B88A;--album-muted:#C2B8A6}
+body.hybrid-two.island-tone{--album-bg:#111C22;--album-accent:#AEC8CE;--album-muted:#AEC0C3}
+body.hybrid-two.kyoto-tone{--album-bg:#241916;--album-accent:#D9AD8D;--album-muted:#CAB6A9}
+body.hybrid-two.album-tone{background:var(--album-bg);color:#F0EBE3;--teal:var(--album-accent);--line:#EDE7D424}
+.album-tone .top-shell,.album-tone footer{background:transparent;color:inherit}
+.album-tone .site-nav{border-bottom-color:#EDE7D424}
+.album-tone .logo-symbol,.album-tone .section-label,.album-tone .chap-no{color:var(--album-accent)}
+.album-tone .logo-words small,.album-tone .h2-intro .lead,.album-tone .chap-head p,
+.album-tone .island-chapter-head p,.album-tone .kyoto-part-head p,.album-tone .xpan-meta,
+.album-tone .island-meta,.album-tone .kyoto-meta,.album-tone .h2-intro .meta{color:var(--album-muted)}
+.album-tone .site-nav .navlinks a:hover,.album-tone .site-nav .navlinks a:focus-visible,
+.album-tone .album-shell .back,.album-tone .xpan-heading .back,.album-tone .island-shell .back,
+.album-tone .kyoto-shell .back,.album-tone .page-footer a,.album-tone .xpan-footer a,
+.album-tone .island-footer a,.album-tone .kyoto-footer a,.album-tone .h2-outro .text-cta,
+.album-tone .kyoto-parts a{color:var(--album-accent)}
+.album-tone .page-footer,.album-tone .xpan-footer,.album-tone .island-footer,.album-tone .kyoto-footer{color:var(--album-muted)}
+.album-tone .kyoto-parts a{border-bottom-color:var(--album-accent)}
+.album-tone .photocap{color:var(--album-muted)}
+.album-tone :focus-visible{outline-color:var(--album-accent)}
+
+/* A restrained hint of the journal's background on its cover card. */
+.album-collection .cover-kumano{background:radial-gradient(ellipse at 28% 25%,#28372C,#18241B 72%)}
+.album-collection .cover-hiroshima{background:radial-gradient(ellipse at 28% 25%,#39332A,#242019 72%)}
+.album-collection .cover-island{background:radial-gradient(ellipse at 28% 25%,#253B43,#18252B 72%)}
+.album-collection .cover-kyoto{background:radial-gradient(ellipse at 28% 25%,#412B25,#291D1A 72%)}
